@@ -1,0 +1,16 @@
+# Thư viện Python
+pandas>=2.0.0
+python-dotenv>=1.0.1
+
+# AI & LLM framework
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-cohere>=0.1.0
+langgraph>=0.0.55
+
+# Stock data
+vnstock>=0.3.0
+
+# Web framework
+fastapi>=0.110.0
+uvicorn>=0.29.0

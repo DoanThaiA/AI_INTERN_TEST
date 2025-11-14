@@ -1,0 +1,43 @@
+# -----------------------------
+# 1. BÍ MẬT VÀ CẤU HÌNH (Rất quan trọng)
+# -----------------------------
+# File chứa biến môi trường và thông tin nhạy cảm
+.env
+*.env
+
+# -----------------------------
+# 2. MÔI TRƯỜNG ẢO (Rất quan trọng)
+# -----------------------------
+# Thư mục môi trường ảo (venv, .venv, env)
+.venv/
+venv/
+env/
+
+# -----------------------------
+# 3. PYTHON
+# -----------------------------
+# Thư mục cache của Python
+__pycache__/
+
+# Bytecode đã biên dịch
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------
+# 4. CẤU HÌNH IDE (Trình soạn thảo code)
+# -----------------------------
+# Cho PyCharm
+.idea/
+
+# Cho VS Code
+.vscode/
+
+# -----------------------------
+# 5. FILE HỆ THỐNG
+# -----------------------------
+# File rác của macOS
+.DS_Store
+
+# File rác của Windows
+Thumbs.db
